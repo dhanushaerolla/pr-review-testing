@@ -1,4 +1,4 @@
-
+import ast
 def divide(a, b):
     return a / b
 
@@ -26,6 +26,5 @@ def check_age(age):
 def get_user_name(user):
     return user["profile"]["name"]
 
-
 def execute_expression(expression):
-    return eval(expression)
+    return ast.literal_eval(expression)
